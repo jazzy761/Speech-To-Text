@@ -1,0 +1,5 @@
+# Ignore LJSpeech dataset
+LJSpeech/
+LJSpeech-1.1/
+datasets/LJSpeech/
+data/LJSpeech/
